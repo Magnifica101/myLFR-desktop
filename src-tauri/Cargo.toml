@@ -32,7 +32,7 @@ updater-pilot = ["desktop", "dep:pilot-update-http"]
 tauri-build = { version = "2.7.1", features = [] }
 
 [dependencies]
-base64 = "0.22.1"
+base64 = "0.23.1"
 chrono = { version = "0.4.42", features = ["serde"] }
 hex = "0.4.3"
 rusqlite = { version = "0.40.2", features = ["backup", "bundled"] }
