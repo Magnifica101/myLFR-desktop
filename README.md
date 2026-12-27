@@ -4,17 +4,7 @@ myLFR Desktop is free Windows software for New Zealand Licensed Fish Receivers (
 
 The LFR business's records stay on its own computer. There is no account to set up, and records are never sent over the internet. Each installation is for one LFR business.
 
-Download the windows installer file on the right --> under 'Releases'.  
-
-## Before using myLFR Desktop
-
-**myLFR Desktop is free, open-source software released under Creative Commons Zero (CC0 1.0).** It has been placed in the public domain: nobody owns it, and anyone may use, copy, change or share it.
-
-1. **LFRs are responsible for their returns.** myLFR helps record landings and prepare figures, but returns are never filed or submitted by the software. The figures should be checked against the LFR's own records before being used in a return. Accurate, timely filing remains the LFR's responsibility.
-2. **There is no warranty.** Because myLFR is free and in the public domain, it is provided as it is, with no promise that it is free of mistakes or right for an LFR business. As far as the law allows, nobody involved in making it is responsible for any loss that comes from using it.
-3. **It is not an official product.** myLFR is not made by, connected with, or endorsed by Fisheries New Zealand, the Ministry for Primary Industries, or FishServe.
-4. **Records stay on the computer.** myLFR never sends records anywhere. Backups are the LFR's responsibility. A backup folder can be chosen in **Settings**, ideally on a USB drive, OneDrive or other cloud storage.
-5. **Support is not guaranteed.** Problems can be reported on GitHub, but fixes are not guaranteed.
+Download the Windows installer from the [GitHub Releases page](https://github.com/Magnifica101/myLFR-desktop/releases).
 
 ## What myLFR does
 
@@ -37,20 +27,29 @@ Download the windows installer file on the right --> under 'Releases'.
 
 **Keeping records safe**
 
-- Records stay on the LFR's computer. Nothing is sent anywhere, and there is no account to set up.
+- Records stay on the LFR's computer. No data is transmitted.
 - myLFR backs up records each day changes are made, to a folder chosen by the LFR, such as a USB stick or OneDrive.
-- If a computer breaks, myLFR can be installed on a new one and the latest backup restored.
-- Before restoring, myLFR checks the backup is complete and undamaged. If anything goes wrong, the records are put back as they were.
+- In case of device/computer failure, myLFR can be installed on a new device and the latest backup restored.
 
 **Updates**
 
-- Updates are installed only when the LFR chooses to install them. myLFR gives a monthly reminder to check for updates, or it can check every day if that option is selected.
-- Before every update, it checks the update really came from myLFR and backs up the records.
+- Updates are installed only when the LFR chooses to install them. 
 
 **Help**
 
-- Plain-English answers to common questions, even without internet, and a **Help** button on every page.
-- Problems can be reported through **Settings → Bug report** without sharing any business details.
+- Answers to common use questions, even without internet, and a **Help** button on every page.
+- Bugs can be reported through **Settings → Bug report**.  
+
+## Before using myLFR Desktop
+
+**myLFR Desktop is free, open-source software released under Creative Commons Zero (CC0 1.0).** It has been placed in the public domain: nobody owns it, and anyone may use, copy, change or share it.
+
+1. **LFRs are responsible for their returns.** myLFR helps record landings and prepare figures, but returns are never filed or submitted by the software. The figures should be checked against the LFR's own records before being used in a return. Accurate, timely filing remains the LFR's responsibility.
+2. **There is no warranty.** Because myLFR is free and in the public domain, it is provided as it is, with no promise that it is free of mistakes or right for an LFR business. As far as the law allows, nobody involved in making it is responsible for any loss that comes from using it.
+3. **It is not an official product.** myLFR is not made by, connected with, or endorsed by Fisheries New Zealand, the Ministry for Primary Industries, or FishServe.
+4. **Records stay on the computer.** myLFR never sends records anywhere. Backups are the LFR's responsibility. A backup folder can be chosen in **Settings**, ideally on a USB drive, OneDrive or other cloud storage.
+5. **Support is not guaranteed.** Problems can be reported on GitHub, but fixes are not guaranteed.
+
 
 ## Licence and contributions
 
@@ -120,7 +119,7 @@ Fishstocks do not all share one fishing year. Which catalogue stocks fall in the
 
 Receiver-facing installation, update, uninstall, and backup guidance is in [docs/installing-windows.md](docs/installing-windows.md).
 
-The `Release Windows` workflow builds an x64 current-user NSIS installer for Windows 10 22H2 and Windows 11. Public releases are unsigned: Windows shows them as from an unknown publisher, and receivers check the download against the release page instead (see [docs/installing-windows.md](docs/installing-windows.md)). Its default dispatch creates an unpublished pilot artifact signed by the stable self-signed `myLFR Desktop Pilot Testing` certificate. The artifact includes only the public certificate, fingerprint-pinned trust/removal scripts, and tester instructions; its private key never leaves protected local storage and GitHub Actions secrets.
+The `Release Windows` workflow builds an x64 current-user NSIS installer for Windows 10 22H2 and Windows 11. Public releases are unsigned: Windows shows them as from an unknown publisher, and receivers check the download against the [GitHub Releases page](https://github.com/Magnifica101/myLFR-desktop/releases) instead (see [docs/installing-windows.md](docs/installing-windows.md)). Its default dispatch creates an unpublished pilot artifact signed by the stable self-signed `myLFR Desktop Pilot Testing` certificate. The artifact includes only the public certificate, fingerprint-pinned trust/removal scripts, and tester instructions; its private key never leaves protected local storage and GitHub Actions secrets.
 
 The workflow has three signing modes:
 
