@@ -4,51 +4,51 @@ myLFR Desktop is free Windows software for New Zealand Licensed Fish Receivers (
 
 An LFR business's records stay on its own computer. There is no account to set up, and records are never sent over the internet. Each installation is for one LFR business.
 
-## What LFRs need to know before using myLFR Desktop
+## Before using myLFR Desktop
 
 **myLFR Desktop is free, open-source software released under Creative Commons Zero (CC0 1.0).** It has been placed in the public domain: nobody owns it, and anyone may use, copy, change or share it.
 
-1. **LFRs are responsible for their returns.** myLFR helps LFRs record landings and prepare figures, but it never files or submits anything. LFRs should check the figures against their own records before using them in a return. They remain responsible for filing accurate returns on time.
+1. **LFRs are responsible for their returns.** myLFR helps record landings and prepare figures, but returns are never filed or submitted by the software. The figures should be checked against the LFR's own records before being used in a return. Accurate, timely filing remains the LFR's responsibility.
 2. **There is no warranty.** Because myLFR is free and in the public domain, it is provided as it is, with no promise that it is free of mistakes or right for an LFR business. As far as the law allows, nobody involved in making it is responsible for any loss that comes from using it.
 3. **It is not an official product.** myLFR is not made by, connected with, or endorsed by Fisheries New Zealand, the Ministry for Primary Industries, or FishServe.
-4. **Records stay on the computer.** myLFR never sends records anywhere. LFRs are responsible for keeping backups and can choose a backup folder in **Settings**, ideally on a USB drive, OneDrive or other cloud storage.
-5. **Support is not guaranteed.** LFRs can report problems on GitHub, but fixes are not guaranteed.
+4. **Records stay on the computer.** myLFR never sends records anywhere. Backups are the LFR's responsibility. A backup folder can be chosen in **Settings**, ideally on a USB drive, OneDrive or other cloud storage.
+5. **Support is not guaranteed.** Problems can be reported on GitHub, but fixes are not guaranteed.
 
 ## What myLFR does
 
 **Recording landings**
 
-- LFRs can enter each landing, including the permit holder, the vessel, the invoice number, and which fish and how much.
+- Each landing can be entered with the permit holder, vessel, invoice number, and the fish and quantities received.
 - Weights are saved exactly as entered, to two decimal places.
-- If an LFR changes or deletes a landing, myLFR keeps a copy of how it was before.
-- LFRs can find any landing by date, permit holder, vessel, fish or invoice number.
-- LFRs can keep a list of permit holders and their vessels. A vessel used by more than one permit holder only needs entering once.
-- 12,256 fishstock codes are built in. LFRs can mark the ones they use most as favourites and add new codes.
+- When a landing is changed or deleted, myLFR keeps a copy of its previous state.
+- Landings can be found by date, permit holder, vessel, fish or invoice number.
+- A list of permit holders and their vessels can be kept in myLFR. A vessel used by more than one permit holder only needs to be entered once.
+- 12,256 fishstock codes are built in. Frequently used codes can be marked as favourites, and new codes can be added.
 - Greenweight, scallop meatweight and counted fish are always added up separately, never mixed.
 
 **Returns and reports**
 
-- The **Home** page shows each LFR business its totals for the fishing year and how many days are left until its return is due on the 15th.
-- LFRs can print or save a monthly summary for each permit holder as a PDF or Excel file, with their business logo.
-- LFRs can save their landings to Excel, with charts showing what came in and who it came from.
-- LFRs can take a full copy of their records out of myLFR at any time.
+- The **Home** page shows the business totals for the fishing year and how many days are left until the return is due on the 15th.
+- A monthly summary for each permit holder can be printed or saved as a PDF or Excel file, with the business logo.
+- Landings can be saved to Excel, with charts showing what came in and who it came from.
+- A full copy of the records can be exported from myLFR at any time.
 
 **Keeping records safe**
 
 - Records stay on the LFR's computer. Nothing is sent anywhere, and there is no account to set up.
-- myLFR backs up records each day an LFR makes changes, to a folder the LFR chooses, such as a USB stick or OneDrive.
-- If an LFR's computer breaks, the LFR can install myLFR on a new one and restore the latest backup.
+- myLFR backs up records each day changes are made, to a folder chosen by the LFR, such as a USB stick or OneDrive.
+- If a computer breaks, myLFR can be installed on a new one and the latest backup restored.
 - Before restoring, myLFR checks the backup is complete and undamaged. If anything goes wrong, the records are put back as they were.
 
 **Updates**
 
-- myLFR only updates when the LFR chooses to update. It reminds the LFR once a month to check, or it can check every day if the LFR prefers.
+- Updates are installed only when the LFR chooses to install them. myLFR gives a monthly reminder to check for updates, or it can check every day if that option is selected.
 - Before every update, it checks the update really came from myLFR and backs up the records.
 
 **Help**
 
 - Plain-English answers to common questions, even without internet, and a **Help** button on every page.
-- If something is not working, **Settings → Bug report** helps LFRs report it without sharing any business details.
+- Problems can be reported through **Settings → Bug report** without sharing any business details.
 
 ## Stack
 
@@ -106,7 +106,7 @@ The migration ledger, compatibility rules, and required test matrix are in
 
 The application ships with a frozen list of 12,256 fishstocks in [`src-tauri/resources/fishstock-catalogue.json`](src-tauri/resources/fishstock-catalogue.json), taken from an earlier version of myLFR on 26 August 2026. It seeds a new database and is never applied to an existing one: application updates do not change the list. `npm run catalogue:validate` checks the file's structure and checksum.
 
-New fishstocks appear over time, and receivers add them themselves on the Species page, choosing how each is measured and which fishing year it belongs to. Built-in stocks are read-only. A receiver can edit or remove only stocks they added; a stock's code and reporting unit lock once a landing uses it, and nothing a landing uses is ever deleted.
+New fishstocks appear over time. Receivers can add them on the Species page, choosing how each is measured and which fishing year it belongs to. Built-in stocks are read-only. Only stocks added by a receiver can be edited or removed. A stock's code and reporting unit are locked once a landing uses it, and no stock used by a landing is ever deleted.
 
 Restoring a backup re-establishes the built-in stocks from the bundled list, because a backup file is untrusted. Receiver-added stocks are kept, after each passes the same validation as one added in the app.
 
@@ -143,7 +143,7 @@ A repository variable available to the secretless build pins the pilot certifica
 
 The workflow builds and tests without secrets, then imports the selected Authenticode certificate only in the isolated signing and bundling job. For signed modes it verifies the executable and installer against the pinned signer and removes imported signing material. It then writes `latest.json`, pointing at the installer's GitHub release download, and `SHA256SUMS.txt`. A separate protected publication job creates the draft GitHub release.
 
-The pilot certificate is not publicly trusted and must never be presented as production security. Testers install `distribution/pilot/myLFR-Desktop-Pilot.cer` into their current user's Trusted Root and Trusted Publishers stores using the included fingerprint-pinned script, then remove it after testing. This enrollment trusts any test binary signed by that pilot key until the certificate is removed or expires.
+The pilot certificate is not publicly trusted and must never be presented as production security. The included fingerprint-pinned script installs `distribution/pilot/myLFR-Desktop-Pilot.cer` into the current user's Trusted Root and Trusted Publishers stores. Testers remove it after testing. This enrollment trusts any test binary signed by that pilot key until the certificate is removed or expires.
 
 The updater public key is committed in `tauri.conf.json`; its encrypted private key remains outside the repository and is supplied only to the isolated bundle step through GitHub Actions secrets. The resulting Tauri signature is checked by the updater before anything is installed. A signed build also requires a valid Authenticode signature from the publisher thumbprint compiled into it. An unsigned release build is compiled with `MYLFR_UNSIGNED_WINDOWS_RELEASE=1` and relies on the Tauri signature alone; a build with neither setting, such as a development build, refuses to install updates.
 
