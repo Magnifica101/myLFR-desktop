@@ -2,7 +2,9 @@
 
 myLFR Desktop is free Windows software for New Zealand Licensed Fish Receivers (LFRs). It gives LFRs an easy way to record the fish they receive from each permit holder and vessel, and turns those records into the monthly figures needed for Licensed Fish Receiver Return (LFRR). The software prepares the figures but the LFR still files the return with FishServe. 
 
-An LFR business's records stay on its own computer. There is no account to set up, and records are never sent over the internet. Each installation is for one LFR business.
+The LFR business's records stay on its own computer. There is no account to set up, and records are never sent over the internet. Each installation is for one LFR business.
+
+Download the windows installer file on the right --> under 'Releases'.  
 
 ## Before using myLFR Desktop
 
@@ -18,18 +20,18 @@ An LFR business's records stay on its own computer. There is no account to set u
 
 **Recording landings**
 
-- Each landing can be entered with the permit holder, vessel, invoice number, and the fish and quantities received.
+- LFRs can record each landing from the permit holder, including the vessel, invoice number, and the fish and quantities received.
 - Weights are saved exactly as entered, to two decimal places.
-- When a landing is changed or deleted, myLFR keeps a copy of its previous state.
-- Landings can be found by date, permit holder, vessel, fish or invoice number.
-- A list of permit holders and their vessels can be kept in myLFR. A vessel used by more than one permit holder only needs to be entered once.
+- Landings can be searched and found by date, permit holder, vessel, fish or invoice number.
+- A list of permit holders and their vessels can be kept in myLFR.
 - 12,256 fishstock codes are built in. Frequently used codes can be marked as favourites, and new codes can be added.
-- Greenweight, scallop meatweight and counted fish are always added up separately, never mixed.
+- Greenweight, scallop meatweight and counted fish are always added up separately.  
 
 **Returns and reports**
 
+- myLFR produces a summary of fishstocks received by the LFR on a permit holder basis.
+- The monthly summary for each permit holder can be printed or saved as a PDF or Excel file, with the business logo.  
 - The **Home** page shows the business totals for the fishing year and how many days are left until the return is due on the 15th.
-- A monthly summary for each permit holder can be printed or saved as a PDF or Excel file, with the business logo.
 - Landings can be saved to Excel, with charts showing what came in and who it came from.
 - A full copy of the records can be exported from myLFR at any time.
 
@@ -50,6 +52,14 @@ An LFR business's records stay on its own computer. There is no account to set u
 - Plain-English answers to common questions, even without internet, and a **Help** button on every page.
 - Problems can be reported through **Settings → Bug report** without sharing any business details.
 
+## Licence and contributions
+
+myLFR Desktop is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). The author has waived all copyright and related rights in it to the extent the law allows, and nobody owns it. Anyone may use, copy, modify, or redistribute it for any purpose without asking or giving credit. As the licence states, it is provided as is, with no warranty. A receiver remains responsible for the accuracy and filing of their own returns.
+
+Bug reports are welcome on the [issue tracker](https://github.com/Magnifica101/myLFR-desktop/issues/new/choose). Outside code changes are not accepted: pull requests are closed without review, because a subtle defect in weight arithmetic or landing revisions may have consequences for the receiver using it. Anyone may fork the repository. Security vulnerabilities must be reported privately as described in [SECURITY.md](SECURITY.md), never in a public issue. Further details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+# Information for software developers
+
 ## Stack
 
 - React 19, TypeScript, Vite, React Router, and React Query in the webview.
@@ -59,12 +69,6 @@ An LFR business's records stay on its own computer. There is no account to set u
 - ExcelJS and PDFMake are click-loaded for offline XLSX and PDF exports.
 
 The React application calls only the typed commands in `src/lib/desktop.ts`. Rust performs validation and owns every database transaction. There is intentionally no generic SQL command.
-
-## Licence and contributions
-
-myLFR Desktop is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). The author has waived all copyright and related rights in it to the extent the law allows, and nobody owns it. Anyone may use, copy, modify, or redistribute it for any purpose without asking or giving credit. As the licence states, it is provided as is, with no warranty. A receiver remains responsible for the accuracy and filing of their own returns.
-
-Bug reports are welcome on the [issue tracker](https://github.com/Magnifica101/myLFR-desktop/issues/new/choose). Outside code changes are not accepted: pull requests are closed without review, because a subtle defect in weight arithmetic or landing revisions may have consequences for the receiver using it. Anyone may fork the repository. Security vulnerabilities must be reported privately as described in [SECURITY.md](SECURITY.md), never in a public issue. Further details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Development
 
