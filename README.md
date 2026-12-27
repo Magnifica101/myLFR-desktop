@@ -2,53 +2,53 @@
 
 myLFR Desktop is free Windows software for New Zealand Licensed Fish Receivers (LFRs). It gives LFRs an easy way to record the fish they receive from each permit holder and vessel, and turns those records into the monthly figures needed for Licensed Fish Receiver Return (LFRR). The software prepares the figures but the LFR still files the return with FishServe. 
 
-Your records stay on your own computer. There is no account to set up, and your records are never sent over the internet. Each installation is for one LFR business.
+An LFR business's records stay on its own computer. There is no account to set up, and records are never sent over the internet. Each installation is for one LFR business.
 
-## What you need to know before using myLFR Desktop
+## What LFRs need to know before using myLFR Desktop
 
 **myLFR Desktop is free, open-source software released under Creative Commons Zero (CC0 1.0).** It has been placed in the public domain: nobody owns it, and anyone may use, copy, change or share it.
 
-1. **You are responsible for your returns.** myLFR helps you record landings and prepare figures, but it never files or submits anything. Check its figures against your own records before you use them in a return. You remain responsible for your returns being accurate and filed on time.
-2. **There is no warranty.** Because myLFR is free and in the public domain, it is provided as it is, with no promise that it is free of mistakes or right for your business. As far as the law allows, nobody involved in making it is responsible for any loss that comes from using it.
+1. **LFRs are responsible for their returns.** myLFR helps LFRs record landings and prepare figures, but it never files or submits anything. LFRs should check the figures against their own records before using them in a return. They remain responsible for filing accurate returns on time.
+2. **There is no warranty.** Because myLFR is free and in the public domain, it is provided as it is, with no promise that it is free of mistakes or right for an LFR business. As far as the law allows, nobody involved in making it is responsible for any loss that comes from using it.
 3. **It is not an official product.** myLFR is not made by, connected with, or endorsed by Fisheries New Zealand, the Ministry for Primary Industries, or FishServe.
-4. **Your records stay on this computer.** myLFR never sends your records anywhere. Keeping backups is up to you: choose a backup folder in Settings, ideally on a USB drive, OneDrive or other cloud storage.
-5. **Support is not guaranteed.** You can report problems on GitHub but fixes are not guaranteed.
+4. **Records stay on the computer.** myLFR never sends records anywhere. LFRs are responsible for keeping backups and can choose a backup folder in **Settings**, ideally on a USB drive, OneDrive or other cloud storage.
+5. **Support is not guaranteed.** LFRs can report problems on GitHub, but fixes are not guaranteed.
 
 ## What myLFR does
 
 **Recording landings**
 
-- Enter each landing: the permit holder, the vessel, the invoice number, and which fish and how much.
-- Weights are saved exactly as you type them, to two decimal places.
-- If you change or delete a landing, myLFR keeps a copy of how it was before.
-- Find any landing by date, permit holder, vessel, fish or invoice number.
-- Keep a list of your permit holders and their vessels. A vessel used by more than one permit holder only needs entering once.
-- 12,256 fishstock codes are built in. Mark the ones you use most as favourites, and add new codes yourself.
+- LFRs can enter each landing, including the permit holder, the vessel, the invoice number, and which fish and how much.
+- Weights are saved exactly as entered, to two decimal places.
+- If an LFR changes or deletes a landing, myLFR keeps a copy of how it was before.
+- LFRs can find any landing by date, permit holder, vessel, fish or invoice number.
+- LFRs can keep a list of permit holders and their vessels. A vessel used by more than one permit holder only needs entering once.
+- 12,256 fishstock codes are built in. LFRs can mark the ones they use most as favourites and add new codes.
 - Greenweight, scallop meatweight and counted fish are always added up separately, never mixed.
 
 **Returns and reports**
 
-- The Home page shows your totals for the fishing year and how many days are left until your return is due on the 15th.
-- Print or save a monthly summary for each permit holder, as a PDF or Excel file, with your business logo.
-- Save your landings to Excel, with charts showing what came in and who it came from.
-- Take a full copy of all your records out of myLFR at any time.
+- The **Home** page shows each LFR business its totals for the fishing year and how many days are left until its return is due on the 15th.
+- LFRs can print or save a monthly summary for each permit holder as a PDF or Excel file, with their business logo.
+- LFRs can save their landings to Excel, with charts showing what came in and who it came from.
+- LFRs can take a full copy of their records out of myLFR at any time.
 
-**Keeping your records safe**
+**Keeping records safe**
 
-- Your records stay on your computer. Nothing is sent anywhere, and there is no account to set up.
-- myLFR backs up your records each day you make changes, to a folder you choose, such as a USB stick or OneDrive.
-- If your computer breaks, install myLFR on a new one and restore your latest backup.
-- Before restoring, myLFR checks the backup is complete and undamaged. If anything goes wrong, your records are put back as they were.
+- Records stay on the LFR's computer. Nothing is sent anywhere, and there is no account to set up.
+- myLFR backs up records each day an LFR makes changes, to a folder the LFR chooses, such as a USB stick or OneDrive.
+- If an LFR's computer breaks, the LFR can install myLFR on a new one and restore the latest backup.
+- Before restoring, myLFR checks the backup is complete and undamaged. If anything goes wrong, the records are put back as they were.
 
 **Updates**
 
-- myLFR only updates when you say so. It reminds you once a month to check, or it can check every day if you prefer.
-- Before every update, it checks the update really came from myLFR and backs up your records.
+- myLFR only updates when the LFR chooses to update. It reminds the LFR once a month to check, or it can check every day if the LFR prefers.
+- Before every update, it checks the update really came from myLFR and backs up the records.
 
 **Help**
 
 - Plain-English answers to common questions, even without internet, and a **Help** button on every page.
-- Something not working? **Settings → Bug report** helps you report it, without sharing any business details.
+- If something is not working, **Settings → Bug report** helps LFRs report it without sharing any business details.
 
 ## Stack
 
@@ -64,7 +64,7 @@ The React application calls only the typed commands in `src/lib/desktop.ts`. Rus
 
 myLFR Desktop is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). The author has waived all copyright and related rights in it to the extent the law allows, and nobody owns it. Anyone may use, copy, modify, or redistribute it for any purpose without asking or giving credit. As the licence states, it is provided as is, with no warranty. A receiver remains responsible for the accuracy and filing of their own returns.
 
-Bug reports are welcome on the [issue tracker](https://github.com/Magnifica101/myLFR-desktop/issues/new/choose). Outside code changes are not accepted: pull requests are closed without review, because a subtle defect in weight arithmetic or landing revisions may have consequences for the receiver using it. You are free to fork. Security vulnerabilities must be reported privately as described in [SECURITY.md](SECURITY.md), never in a public issue. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Bug reports are welcome on the [issue tracker](https://github.com/Magnifica101/myLFR-desktop/issues/new/choose). Outside code changes are not accepted: pull requests are closed without review, because a subtle defect in weight arithmetic or landing revisions may have consequences for the receiver using it. Anyone may fork the repository. Security vulnerabilities must be reported privately as described in [SECURITY.md](SECURITY.md), never in a public issue. Further details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Development
 
@@ -97,7 +97,7 @@ The `--no-default-features` Rust test target exercises the database and backup/r
 - Destination checks: warn when the selected folder is unavailable or appears to share the live database's storage volume.
 - Restore: verifies file shape, SHA-256, application ID, the exact versioned SQLite schema and triggers, foreign keys, and SQLite integrity; it then migrates and normalizes a staged copy before atomic replacement, with a pre-restore safety copy for rollback. The restored installation uses the trusted catalogue bundled with the app and requires its backup folder to be selected again.
 
-Backup files are not independently encrypted. Users must choose a trusted OneDrive, network, or encrypted removable destination.
+Backup files are not independently encrypted. LFRs must choose a trusted OneDrive, network, or encrypted removable destination.
 
 The migration ledger, compatibility rules, and required test matrix are in
 [docs/database-versioning.md](docs/database-versioning.md).
