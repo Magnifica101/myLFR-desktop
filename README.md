@@ -4,7 +4,7 @@ myLFR Desktop is free Windows software for New Zealand Licensed Fish Receivers (
 
 The LFR business's records stay on its own computer. There is no account to set up, and records are never sent over the internet. Each installation is for one LFR business.
 
-Download the windows installer file on the right --> under 'Releases'.  
+Download the Windows installer from the [GitHub Releases page](https://github.com/Magnifica101/myLFR-desktop/releases).
 
 ## What myLFR does
 
@@ -119,7 +119,7 @@ Fishstocks do not all share one fishing year. Which catalogue stocks fall in the
 
 Receiver-facing installation, update, uninstall, and backup guidance is in [docs/installing-windows.md](docs/installing-windows.md).
 
-The `Release Windows` workflow builds an x64 current-user NSIS installer for Windows 10 22H2 and Windows 11. Public releases are unsigned: Windows shows them as from an unknown publisher, and receivers check the download against the release page instead (see [docs/installing-windows.md](docs/installing-windows.md)). Its default dispatch creates an unpublished pilot artifact signed by the stable self-signed `myLFR Desktop Pilot Testing` certificate. The artifact includes only the public certificate, fingerprint-pinned trust/removal scripts, and tester instructions; its private key never leaves protected local storage and GitHub Actions secrets.
+The `Release Windows` workflow builds an x64 current-user NSIS installer for Windows 10 22H2 and Windows 11. Public releases are unsigned: Windows shows them as from an unknown publisher, and receivers check the download against the [GitHub Releases page](https://github.com/Magnifica101/myLFR-desktop/releases) instead (see [docs/installing-windows.md](docs/installing-windows.md)). Its default dispatch creates an unpublished pilot artifact signed by the stable self-signed `myLFR Desktop Pilot Testing` certificate. The artifact includes only the public certificate, fingerprint-pinned trust/removal scripts, and tester instructions; its private key never leaves protected local storage and GitHub Actions secrets.
 
 The workflow has three signing modes:
 
